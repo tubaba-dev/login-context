@@ -20,7 +20,12 @@ export const useNews = ()  => {
 
 
   const onClear = async () => {
-    
+    setArticles([])
+    setHasMore(true)
+    setLoadingMore(false)
+    setFirstLoading(false)
+    setPage(1)
+    setQuery("")
   }
 
   const loadMore = async () => {

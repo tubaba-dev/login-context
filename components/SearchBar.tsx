@@ -27,7 +27,7 @@ const SearchBar = ({query, onChangeQuery, onSearch, onClear, hasResult  }: Searc
                 autoCapitalize="none"/>
 
                 {
-                    !hasResult && (
+                    hasResult && (
                         <Pressable onPress={onClear} style={({pressed}) => [styles.clearButton, pressed && {opacity: 0.8}]}>
                             <Text style={{fontSize:16, color:'black', fontWeight:'400', top:-1}}>×</Text>
                         </Pressable>
