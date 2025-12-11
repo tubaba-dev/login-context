@@ -40,8 +40,6 @@ export const useNews = ()  => {
     setArticles((prev) => [...prev, ...result.articles])
     setPage(nextPage)
     setLoadingMore(false)
-
-    console.log(articles.length)
     setHasMore(articles.length == PAGE_SIZE)
   }
 

@@ -23,7 +23,22 @@ const AppLayout = () => {
     }
 
     return (
-        <Tabs/>
+        <Tabs>
+            <Tabs.Screen
+                name='index'
+                options={{
+                    title:"Homepage"
+                }}
+            />
+            <Tabs.Screen
+                name="news"
+                options={{
+                    headerShown:false,
+                    title:"News List"
+                }}
+            />
+
+        </Tabs>
     )
 }
 

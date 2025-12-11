@@ -3,10 +3,11 @@ import ScreenContainer from '@/components/ScreenContainer'
 import SearchBar from '@/components/SearchBar'
 import Spacer from '@/components/Spacer'
 import { useNews } from '@/hooks/useNews'
+import { router } from 'expo-router'
 import React, { useCallback } from 'react'
 import { ActivityIndicator, FlatList, Pressable, StyleSheet, Text, View } from 'react-native'
 
-const detail = () => {
+const NewsIndex = () => {
   
   const {
     query,
@@ -22,7 +23,13 @@ const detail = () => {
 
   const onArticlePressed = (article:Article) => {
     if(article.url){
-      
+      router.push({
+        pathname:"/news/news_detail",
+        params:{
+          url: article.url,
+          title: article.title,
+        }
+      })
     }
   }
 
@@ -106,6 +113,6 @@ const detail = () => {
   )
 }
 
-export default detail
+export default NewsIndex
 
 const styles = StyleSheet.create({})
